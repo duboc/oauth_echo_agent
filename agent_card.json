@@ -1,0 +1,33 @@
+{
+  "protocolVersion": "v1.0",
+  "name": "OAuth Echo Agent",
+  "description": "An agent that echoes the authentication details received from the client.",
+  "url": "http://localhost:10002/",
+  "iconUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDJhMTAgMTAgMCAxIDAgMTAgMTBBMTAgMTAgMCAwIDAgMTIgMnptMCAxNmEyIDIgMCAxIDEtMi0yIDIgMiAwIDAgMSAyIDJ6bTAtNmEzIDMgMCAwIDAtMy0zIi8+PC9zdmc+",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": true,
+    "extensions": []
+  },
+  "skills": [
+    {
+      "id": "echo_auth",
+      "name": "Echo Authentication",
+      "description": "Returns the authentication context provided to the agent.",
+      "tags": [
+        "auth",
+        "debug"
+      ],
+      "examples": [
+        "Who am I?",
+        "Show my auth details"
+      ]
+    }
+  ],
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ]
+}
